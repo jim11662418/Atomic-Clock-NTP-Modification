@@ -48,5 +48,6 @@ The photo above shows details of a 'SkyScan' Atomic Clock on which the WWVB rece
 https://github.com/user-attachments/assets/5a63e140-8412-42de-95e4-2bb3fc324b43
 <p align="center">Monitoring the first 30 seconds of the time signal output from the ESP8266 to the clock controller</p><br>
 
-
+<p align="center"><img src="/images/Atomic Clock NTP Modification V3.0.png"/>
+<p style="text-align:justify;">Circuit to generate two 'RST' pulses necessary to wake some ESP-01 from Deep Sleep mode.</p><br>
 
