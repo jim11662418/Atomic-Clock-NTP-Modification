@@ -42,7 +42,7 @@ The revised sketch (AtomicClock2.ino) puts the the ESP8266 module into 'Deep Sle
 <p align="center"><img src="/images/Atomic Clock 9.JPG"/>
 <p align="center">Details of a 'SkyScan" Atomic Clock PCB</p><br>
 
-The photo above shows details of a 'SkyScan' Atomic Clock on which the WWVB receiver (the blob on the left) and the Clock Controller (the blob on the right) are both mounted on one printed circuit board. There are two PCB traces connecting the two blobs. It takes a bit of probing with an oscilloscope to identify which of the two traces is the 'PON' line and which is the 'TCO' line. The 'PON' line starts out HIGH and goes LOW when the clock controller starts searching for a signal from WWVB. The 'TCO' line looks like the signal in the video below. Once identified, the 'TCO' trace has been cut to isolate the receiver from the clock controller.<br>
+The photo above shows details of a 'SkyScan' Atomic Clock on which the WWVB receiver (the blob on the left) and the Clock Controller (the blob on the right) are both mounted on one printed circuit board. There are two PCB traces connecting the two blobs. It takes a bit of probing with an oscilloscope to identify which of the two traces is the 'PON' line and which is the 'TCO' line. The 'PON' line starts out HIGH and goes LOW at midnight when the clock controller starts searching for a signal from WWVB. The 'TCO' line looks like the signal in the video below. Once identified, the 'TCO' trace has been cut to isolate the receiver from the clock controller.<br>
 
 
 https://github.com/user-attachments/assets/5a63e140-8412-42de-95e4-2bb3fc324b43
@@ -51,3 +51,4 @@ https://github.com/user-attachments/assets/5a63e140-8412-42de-95e4-2bb3fc324b43
 <p align="center"><img src="/images/Atomic Clock NTP Modification V3.0.png"/>
 <p align="center">Circuit to generate two 'RST' pulses necessary to wake some ESP-01 modules from Deep Sleep mode.</p><br>
 
+Recently I've come across ESP-01 modules that require two reset pulses to wake from deep sleep. While this is not considered normal behaviour, I've found it occurring with four different batches of modules from four different manufacturers. The 'RST' circuit in the schematic above uses CD4007 XNOR gates to produce the required pulses.
