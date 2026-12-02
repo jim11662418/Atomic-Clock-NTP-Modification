@@ -51,4 +51,4 @@ https://github.com/user-attachments/assets/5a63e140-8412-42de-95e4-2bb3fc324b43
 <p align="center"><img src="/images/Atomic Clock NTP Modification V3.0.png"/>
 <p align="center">Circuit to generate two 'RST' pulses necessary to wake some ESP-01 modules from Deep Sleep mode.</p><br>
 
-Recently I've come across ESP-01 modules that require two reset pulses to wake from deep sleep. While this is not considered normal behaviour, I've found it occurring with four different batches of modules from four different manufacturers. The 'RST' circuit in the schematic above uses CD4077 XNOR gates to produce the required pulses.
+Recently I've come across ESP-01 modules that require two reset pulses to wake from deep sleep. While this is not considered normal behaviour for ESP8266 modules, I've found it occurring with four different batches of modules from four different manufacturers. The 'RST' circuit in the schematic above uses CD4077 XNOR gates to produce the required pulses.
